@@ -1,0 +1,50 @@
+[
+  {
+    "id": "local-001",
+    "category": "local",
+    "title": "Weekly Friendly Visitor Volunteer",
+    "organization": "Gentiva Hospice",
+    "location": "Marana/Tucson, AZ",
+    "url": "https://www.idealist.org/en/volunteer-opportunity/cf1dd2a8369b4286a928c3d3fbdb3041-gentiva-hospice-weekly-friendly-visitor-volunteer-1-hourweek-gentiva-hospice-marana-tucson",
+    "source": "web-search",
+    "date_found": "2026-11-28",
+    "hours_per_week": 1,
+    "hours_note": "1 hour per week",
+    "schedule_flexibility": "Flexible schedule, choose your own hours",
+    "description": "Visit with hospice patients to provide companionship and emotional support through weekly phone calls or in-person visits. Bring joy and connection to those in hospice care.",
+    "requirements": "18+, background check, willingness to commit to 1 hour per week, kind spirit and listening ear",
+    "contact": "Gentiva Hospice, Tucson/Marana, AZ"
+  },
+  {
+    "id": "local-002",
+    "category": "local",
+    "title": "Senior Companion",
+    "organization": "Our Family Services SCP Program",
+    "location": "Tucson, AZ",
+    "url": "https://www.idealist.org/en/nonprofit/fc6d0fa071914dad8e646f7a811ce55e-our-family-services-scp-program-tucson",
+    "source": "web-search",
+    "date_found": "2026-11-28",
+    "hours_per_week": 20,
+    "hours_note": "approximately 20 hours a week",
+    "schedule_flexibility": "Flexible, serves 2-4 clients weekly",
+    "description": "Senior Companion program providing companionship and support to frail adults in their homes. Serve 2-4 clients on a weekly basis, providing friendship and assistance.",
+    "requirements": "55 years or older, pass background check, reliable transportation",
+    "contact": "(520) 323-1708 ext., Bellevue St., Tucson, AZ"
+  },
+  {
+    "id": "remote-001",
+    "category": "remote",
+    "title": "Volunteer Crisis Line Counselor",
+    "organization": "Didi Hirsch Mental Health Services",
+    "location": "Remote",
+    "url": "https://www.ziprecruiter.com/c/Didi-Hirsch-Mental-Health-Services/Job/Volunteer-Crisis-Line-Counselor/-in-Los-Angeles,CA?jid=36c60fa7ddc2a97d",
+    "source": "web-search",
+    "date_found": "2026-11-28",
+    "hours_per_week": 4,
+    "hours_note": "one weekly 4-hour shift",
+    "schedule_flexibility": "Weekly 4-hour shift, 12-month commitment",
+    "description": "Volunteer Crisis Counselor for 24/7 Crisis Line. Provide emotional support and crisis intervention via phone. After completing 6-week training, commit to one 4-hour shift per week for at least 12 months.",
+    "requirements": "18+, complete 6-week training program, commit to 4 hours/week for 12 months, basic computer competency, fluent in English",
+    "contact": "Didi Hirsch Mental Health Services"
+  }
+]
